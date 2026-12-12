@@ -1,4 +1,3 @@
-coopgraph
 coopstorage>=1.24
-cooptools>=1.69
+cooptools>=1.91
 Pypubsub

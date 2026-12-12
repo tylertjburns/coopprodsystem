@@ -1,6 +1,6 @@
 import uuid
 import time
-from coopgraph.graphs import Graph, Node, Edge
+from cooptools.graphs import Graph, Node, Edge
 from typing import List, Dict, Tuple, Callable
 from coopprodsystem.factory.station import Station, ResourceUomKey
 from coopstorage.storage.loc_load.dcs import ContainerContent
